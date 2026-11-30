@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emerald_primary">#FF0D564B</color>
+    <color name="gold_secondary">#FFB57C12</color>
+    <color name="ivory_background">#FFFAF6EE</color>
+    <color name="olive_primary">#FF4E6822</color>
+    <color name="phosphor_primary">#FF00C853</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

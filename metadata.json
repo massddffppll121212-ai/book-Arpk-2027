@@ -1,0 +1,6 @@
+{
+  "name": "مناهج اليمن – التعليم الأساسي",
+  "description": "تطبيق مناهج اليمن – التعليم الأساسي (الصفوف 1–6) لإدارة وقراءة الكتب المدرسية الرسمية بصيغة PDF دون اتصال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
